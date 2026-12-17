@@ -1,29 +1,55 @@
-*{
+* {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
 }
-.mas1{
-  display: flex;
-  justify-content: space-around; 
-   background-color: black;
-   gap: 80px;
-   padding: px;
-}
 
-.bajin1{
-
+.mas1 {
   display: flex;
-  gap: 40px;
-  padding: 10px;
-  color: rgb(165, 165, 165);
-  font-family: Arial, Helvetica, sans-serif;
-}
-.bajin2{
+  justify-content: space-around;
   background-color: black;
+  gap: 80px;
+}
+
+.bajin1 {
   display: flex;
   gap: 40px;
   padding: 10px;
   color: rgb(165, 165, 165);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.bajin2 {
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+  color: rgb(165, 165, 165);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mas2 {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  gap: 500px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bajin3 {
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+
+}
+.Favorits{
+  color: rgb(81, 81, 81);
+  font-size: 20px;
+}
+
+.mutq {
+  font-size: 17px;
+  color:rgb(52, 100, 190) ;
+}
+.hayt{
+    color:rgb(52, 100, 190) ;
 }
